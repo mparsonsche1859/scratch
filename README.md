@@ -15,6 +15,23 @@ $$\min \quad \mathbf{i}^\top R\, \mathbf{i} + \omega^2\, \boldsymbol{\lambda}^\t
 - Current: $\|\mathbf{i}\| \leq i_{\max}$
 - PWA flux map: $\boldsymbol{\lambda} = L_k\, \mathbf{i} + \mathbf{o}_k$ for active region $k$
 
+## 2026-02-21 — Paper Rec (Claude)
+
+**Title:** On the Tightness of SDP Relaxations of QCQPs
+**Authors:** Alex L. Wang, Fatma Kılınç-Karzan
+**Journal:** Mathematical Programming, vol. 193, pp. 33–73, 2022
+**Preprint (free):** https://arxiv.org/abs/1911.09195
+
+**Read this tutorial first:** https://arxiv.org/abs/2107.06885
+
+**Why:** Directly answers your open question "maybe continuous relaxation is fine?"
+Gives a computable criterion to tell in advance whether your SDP returns a rank-1
+(globally optimal) solution or has a relaxation gap. You already see rank-1 at low
+torque and rank > 1 at high speed — this paper explains why. Natural follow-on:
+hybrid SDP/MIQCP algorithm (SDP where tight, MIQCP fallback elsewhere) → TAC/L-CSS paper.
+
+---
+
 ## 2026-02-21 — Graduation Timeline (Claude's take)
 
 Probably 2028. Clean 3-paper arc:
